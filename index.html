@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="Explore the Mahabharata dynasty from King Shantanu to King Janamejaya." name="description"/>
+  <title>
+   Mahabharata | Dynasty Tree
+  </title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="site-header">
+   <a aria-label="Mahabharata home" class="brand" href="#">
+    <span class="brand-mark">
+     ॐ
+    </span>
+    <span>
+     <strong>
+      MAHABHARATA
+     </strong>
+     <small>
+      THE STORY OF A DYNASTY
+     </small>
+    </span>
+   </a>
+   <nav aria-label="Main navigation" class="main-nav">
+    <a class="active" href="#">
+     Dynasty
+    </a>
+    <a href="#about">
+     About
+    </a>
+    <a href="#sources">
+     References
+    </a>
+   </nav>
+   <button aria-label="Toggle navigation" class="menu-toggle" id="menuToggle" type="button">
+    ☰
+   </button>
+  </header>
+  <main>
+   <section class="hero">
+    <div class="hero-ornament">
+     ✦ &nbsp; THE KURU LINEAGE &nbsp; ✦
+    </div>
+    <h1>
+     From Shantanu
+     <br/>
+     <em>
+      to Janamejaya
+     </em>
+    </h1>
+    <p>
+     Trace the generations of the Kuru dynasty and explore the family relationships at the heart of the Mahabharata.
+    </p>
+    <a class="hero-link" href="#tree">
+     EXPLORE THE LINEAGE
+     <span>
+      &darr;
+     </span>
+    </a>
+   </section>
+   <section class="tree-section" id="tree">
+    <div class="tree-viewer" id="treeViewer">
+     <div class="section-heading">
+      <div>
+       <p class="eyebrow">
+        THE DYNASTY
+       </p>
+       <h2>
+        Family tree
+       </h2>
+       <p class="section-intro">
+        Select a name to reveal or hide the next generation.
+       </p>
+      </div>
+      <div class="tree-actions">
+       <button class="action-button" id="expandAll" type="button">
+        Expand all
+       </button>
+       <button class="action-button secondary" id="collapseAll" type="button">
+        Collapse all
+       </button>
+      </div>
+     </div>
+     <div class="legend">
+      <span>
+       <i class="dot royal">
+       </i>
+       Kuru dynasty
+      </span>
+      <span>
+       <i class="dot sage">
+       </i>
+       Sages / other lineage
+      </span>
+      <span>
+       <i class="dot next">
+       </i>
+       Later generation
+      </span>
+     </div>
+     <div class="tree-toolbar">
+      <label class="search-box">
+       <span>
+        &telrec;
+       </span>
+       <input id="searchInput" placeholder="Find a person, e.g. Arjuna" type="search"/>
+      </label>
+      <span aria-live="polite" id="searchStatus">
+      </span>
+      <div class="zoom-controls">
+       <button class="zoom-button" id="zoomOut" title="Zoom out" type="button">
+        &minus;
+       </button>
+       <span id="zoomLevel">
+        100%
+       </span>
+       <button class="zoom-button" id="zoomIn" title="Zoom in" type="button">
+        +
+       </button>
+       <button class="zoom-button fit-button" id="fitScreen" type="button">
+        Fit to Screen
+       </button>
+      </div>
+      <button class="fullscreen-btn" id="fullscreenToggle" type="button">
+       ⛶ Full Screen
+      </button>
+     </div>
+     <div class="tree-scroll">
+      <div class="tree" id="familyTree">
+       <ul>
+        <li>
+         <div class="person-card root">
+          <button aria-expanded="true" aria-label="Toggle Shantanu's descendants" class="node-toggle" type="button">
+           &minus;
+          </button>
+          <span class="person-name">
+           King Shantanu
+          </span>
+          <span class="person-note">
+           KURU KING
+          </span>
+         </div>
+         <ul>
+          <li>
+           <div class="person-card">
+            <button aria-expanded="true" aria-label="Toggle Devavrata's branch" class="node-toggle" type="button">
+             &minus;
+            </button>
+            <span class="person-name">
+             Devi Ganga
+            </span>
+            <span class="person-note">
+             WIFE OF SHANTANU
+            </span>
+           </div>
+           <ul>
+            <li>
+             <div class="person-card">
+              <span class="person-name">
+               Devavrata
+              </span>
+              <span class="person-note">
+               BHISHMA &middot; SON OF SHANTANU AND GANGA
+              </span>
+             </div>
+            </li>
+           </ul>
+          </li>
+          <li>
+           <div class="person-card">
+            <button aria-expanded="true" aria-label="Toggle Satyavati's branch" class="node-toggle" type="button">
+             &minus;
+            </button>
+            <span class="person-name">
+             Satyavati
+            </span>
+            <span class="person-note">
+             WIFE OF SHANTANU
+            </span>
+           </div>
+           <ul>
+            <li>
+             <div class="person-card sage-card">
+              <button aria-expanded="true" aria-label="Toggle Vyasa's branch" class="node-toggle" type="button">
+               &minus;
+              </button>
+              <span class="person-name">
+               Parashara
+              </span>
+              <span class="person-note">
+               SAGE &middot; FATHER OF VYASA
+              </span>
+             </div>
+             <ul>
+              <li>
+               <div class="person-card sage-card">
+                <span class="person-name">
+                 Krishna Dvaipayana Vyasa
+                </span>
+                <span class="person-note">
+                 SON OF PARASHARA AND SATYAVATI
+                </span>
+               </div>
+              </li>
+             </ul>
+            </li>
+            <li>
+             <div class="person-card">
+              <span class="person-name">
+               Chitrangada
+              </span>
+              <span class="person-note">
+               SON OF SHANTANU AND SATYAVATI
+              </span>
+             </div>
+            </li>
+            <li>
+             <div class="person-card">
+              <button aria-expanded="true" aria-label="Toggle Vichitravirya's descendants" class="node-toggle" type="button">
+               &minus;
+              </button>
+              <span class="person-name">
+               Vichitravirya
+              </span>
+              <span class="person-note">
+               SON OF SHANTANU AND SATYAVATI
+              </span>
+             </div>
+             <ul>
+              <li>
+               <div class="person-card">
+                <button aria-expanded="true" aria-label="Toggle Ambika's descendants" class="node-toggle" type="button">
+                 &minus;
+                </button>
+                <span class="person-name">
+                 Ambika
+                </span>
+                <span class="person-note">
+                 QUEEN &middot; NIYOGA WITH VYASA
+                </span>
+               </div>
+               <ul>
+                <li>
+                 <div class="person-card">
+                  <button aria-expanded="true" aria-label="Toggle Dhritarashtra's descendants" class="node-toggle" type="button">
+                   &minus;
+                  </button>
+                  <span class="person-name">
+                   Dhritarashtra
+                  </span>
+                  <span class="person-note">
+                   SON OF AMBIKA AND VYASA
+                  </span>
+                 </div>
+                 <ul>
+                  <li>
+                   <div class="person-card">
+                    <button aria-expanded="true" aria-label="Toggle Gandhari's descendants" class="node-toggle" type="button">
+                     &minus;
+                    </button>
+                    <span class="person-name">
+                     Gandhari
+                    </span>
+                    <span class="person-note">
+                     WIFE OF DHRITARASHTRA
+                    </span>
+                   </div>
+                   <ul>
+                    <li>
+                     <div class="person-card">
+                      <span class="person-name">
+                       Duryodhana
+                      </span>
+                      <span class="person-note">
+                       ELDEST SON OF DHRITARASHTRA
+                      </span>
+                     </div>
+                    </li>
+                    <li>
+                     <div class="person-card">
+                      <span class="person-name">
+                       Dushasana
+                      </span>
+                      <span class="person-note">
+                       SECOND SON OF DHRITARASHTRA
+                      </span>
+                     </div>
+                    </li>
+                    <li>
+                     <div class="person-card">
+                      <span class="person-name">
+                       98 Other Sons
+                      </span>
+                     </div>
+                    </li>
+                    <li>
+                     <div class="person-card">
+                      <span class="person-name">
+                       Duhshala
+                      </span>
+                      <span class="person-note">
+                       DAUGHTER OF DHRITARASHTRA AND GANDHARI
+                      </span>
+                     </div>
+                    </li>
+                   </ul>
+                  </li>
+                 </ul>
+                </li>
+               </ul>
+              </li>
+              <li>
+               <div class="person-card">
+                <button aria-expanded="true" aria-label="Toggle Ambalika's descendants" class="node-toggle" type="button">
+                 &minus;
+                </button>
+                <span class="person-name">
+                 Ambalika
+                </span>
+                <span class="person-note">
+                 QUEEN &middot; NIYOGA WITH VYASA
+                </span>
+               </div>
+               <ul>
+                <li>
+                 <div class="person-card">
+                  <button aria-expanded="true" aria-label="Toggle Pandu's descendants" class="node-toggle" type="button">
+                   &minus;
+                  </button>
+                  <span class="person-name">
+                   Pandu
+                  </span>
+                  <span class="person-note">
+                   SON OF AMBALIKA AND VYASA
+                  </span>
+                 </div>
+                 <ul>
+                  <li>
+                   <div class="person-card">
+                    <button aria-expanded="true" aria-label="Toggle Kunti's descendants" class="node-toggle" type="button">
+                     &minus;
+                    </button>
+                    <span class="person-name">
+                     Kunti
+                    </span>
+                    <span class="person-note">
+                     FIRST WIFE OF PANDU
+                    </span>
+                   </div>
+                   <ul>
+                    <li>
+                     <div class="person-card">
+                      <button aria-expanded="true" aria-label="Toggle Yudhishthira's descendants" class="node-toggle" type="button">
+                       &minus;
+                      </button>
+                      <span class="person-name">
+                       Yudhishthira
+                      </span>
+                      <span class="person-note">
+                       SON OF DHARMA (YAMA)
+                      </span>
+                     </div>
+                     <ul>
+                      <li>
+                       <div class="person-card">
+                        <button aria-expanded="true" aria-label="Toggle Draupadi's descendants" class="node-toggle" type="button">
+                         &minus;
+                        </button>
+                        <span class="person-name">
+                         Draupadi
+                        </span>
+                        <span class="person-note">
+                         WIFE OF ALL FIVE PANDAVAS
+                        </span>
+                       </div>
+                       <ul>
+                        <li>
+                         <div class="person-card">
+                          <span class="person-name">
+                           Prativindhya
+                          </span>
+                          <span class="person-note">
+                           SON OF YUDHISHTHIRA AND DRAUPADI
+                          </span>
+                         </div>
+                        </li>
+                       </ul>
+                      </li>
+                      <li>
+                       <div class="person-card">
+                        <button aria-expanded="true" aria-label="Toggle Devika's descendants" class="node-toggle" type="button">
+                         &minus;
+                        </button>
+                        <span class="person-name">
+                         Devika
+                        </span>
+                        <span class="person-note">
+                         WIFE OF YUDHISHTHIRA
+                        </span>
+                       </div>
+                       <ul>
+                        <li>
+                         <div class="person-card">
+                          <span class="person-name">
+                           Yaudheya
+                          </span>
+                          <span class="person-note">
+                           SON OF YUDHISHTHIRA AND DEVIKA
+                          </span>
+                         </div>
+                        </li>
+                       </ul>
+                      </li>
+                     </ul>
+                    </li>
+                    <li>
+                     <div class="person-card">
+                      <button aria-expanded="true" aria-label="Toggle Bhima's descendants" class="node-toggle" type="button">
+                       &minus;
+                      </button>
+                      <span class="person-name">
+                       Bhima
+                      </span>
+                      <span class="person-note">
+                       SON OF VAYU
+                      </span>
+                     </div>
+                     <ul>
+                      <li>
+                       <div class="person-card">
+                        <button aria-expanded="true" aria-label="Toggle Draupadi's descendants" class="node-toggle" type="button">
+                         &minus;
+                        </button>
+                        <span class="person-name">
+                         Draupadi
+                        </span>
+                        <span class="person-note">
+                         WIFE OF ALL FIVE PANDAVAS
+                        </span>
+                       </div>
+                       <ul>
+                        <li>
+                         <div class="person-card">
+                          <span class="person-name">
+                           Sutasoma
+                          </span>
+                          <span class="person-note">
+                           SON OF BHIMA AND DRAUPADI
+                          </span>
+                         </div>
+                        </li>
+                       </ul>
+                      </li>
+                      <li>
+                       <div class="person-card">
+                        <button aria-expanded="true" aria-label="Toggle Hidimbi's descendants" class="node-toggle" type="button">
+                         &minus;
+                        </button>
+                        <span class="person-name">
+                         Hidimbi
+                        </span>
+                        <span class="person-note">
+                         RAKSHASI &middot; WIFE OF BHIMA
+                        </span>
+                       </div>
+                       <ul>
+                        <li>
+                         <div class="person-card">
+                          <span class="person-name">
+                           Ghatotkacha
+                          </span>
+                          <span class="person-note">
+                           SON OF BHIMA AND HIDIMBI
+                          </span>
+                         </div>
+                        </li>
+                       </ul>
+                      </li>
+                      <li>
+                       <div class="person-card">
+                        <button aria-expanded="true" aria-label="Toggle Valandhara's descendants" class="node-toggle" type="button">
+                         &minus;
+                        </button>
+                        <span class="person-name">
+                         Valandhara
+                        </span>
+                        <span class="person-note">
+                         PRINCESS OF KASHI &middot; WIFE OF BHIMA
+                        </span>
+                       </div>
+                       <ul>
+                        <li>
+                         <div class="person-card">
+                          <span class="person-name">
+                           Sarvaga
+                          </span>
+                          <span class="person-note">
+                           SON OF BHIMA AND VALANDHARA
+                          </span>
+                         </div>
+                        </li>
+                       </ul>
+                      </li>
+                     </ul>
+                    </li>
+                    <li>
+                     <div class="person-card">
+                      <button aria-expanded="true" aria-label="Toggle Arjuna's descendants" class="node-toggle" type="button">
+                       &minus;
+                      </button>
+                      <span class="person-name">
+                       Arjuna
+                      </span>
+                      <span class="person-note">
+                       SON OF INDRA
+                      </span>
+                     </div>
+                     <ul>
+                      <li>
+                       <div class="person-card">
+                        <button aria-expanded="true" aria-label="Toggle Draupadi's descendants" class="node-toggle" type="button">
+                         &minus;
+                        </button>
+                        <span class="person-name">
+                         Draupadi
+                        </span>
+                        <span class="person-note">
+                         WIFE OF ALL FIVE PANDAVAS
+                        </span>
+                       </div>
+                       <ul>
+                        <li>
+                         <div class="person-card">
+                          <span class="person-name">
+                           Shrutakarma
+                          </span>
+                          <span class="person-note">
+                           SON OF ARJUNA AND DRAUPADI
+                          </span>
+                         </div>
+                        </li>
+                       </ul>
+                      </li>
+                      <li>
+                       <div class="person-card">
+                        <button aria-expanded="true" aria-label="Toggle Subhadra's descendants" class="node-toggle" type="button">
+                         &minus;
+                        </button>
+                        <span class="person-name">
+                         Subhadra
+                        </span>
+                        <span class="person-note">
+                         WIFE OF ARJUNA
+                        </span>
+                       </div>
+                       <ul>
+                        <li>
+                         <div class="person-card">
+                          <button aria-expanded="true" aria-label="Toggle Abhimanyu's descendants" class="node-toggle" type="button">
+                           &minus;
+                          </button>
+                          <span class="person-name">
+                           Abhimanyu
+                          </span>
+                          <span class="person-note">
+                           SON OF ARJUNA AND SUBHADRA
+                          </span>
+                         </div>
+                         <ul>
+                          <li>
+                           <div class="person-card">
+                            <button aria-expanded="true" aria-label="Toggle Uttara's descendants" class="node-toggle" type="button">
+                             &minus;
+                            </button>
+                            <span class="person-name">
+                             Uttara
+                            </span>
+                            <span class="person-note">
+                             WIFE OF ABHIMANYU
+                            </span>
+                           </div>
+                           <ul>
+                            <li>
+                             <div class="person-card next-card">
+                              <button aria-expanded="true" aria-label="Toggle Parikshit's descendants" class="node-toggle" type="button">
+                               &minus;
+                              </button>
+                              <span class="person-name">
+                               Parikshit
+                              </span>
+                              <span class="person-note">
+                               SON OF ABHIMANYU AND UTTARA &middot; KURU KING
+                              </span>
+                             </div>
+                             <ul>
+                              <li>
+                               <div class="person-card">
+                                <button aria-expanded="true" aria-label="Toggle Madravati's descendants" class="node-toggle" type="button">
+                                 &minus;
+                                </button>
+                                <span class="person-name">
+                                 Madravati
+                                </span>
+                                <span class="person-note">
+                                 WIFE OF PARIKSHIT
+                                </span>
+                               </div>
+                               <ul>
+                                <li>
+                                 <div class="person-card next-card">
+                                  <span class="person-name">
+                                   Janamejaya
+                                  </span>
+                                  <span class="person-note">
+                                   ELDEST SON OF PARIKSHIT &middot; KURU KING
+                                  </span>
+                                 </div>
+                                </li>
+                                <li>
+                                 <div class="person-card">
+                                  <span class="person-name">
+                                   Shrutasena
+                                  </span>
+                                  <span class="person-note">
+                                   SON OF PARIKSHIT
+                                  </span>
+                                 </div>
+                                </li>
+                                <li>
+                                 <div class="person-card">
+                                  <span class="person-name">
+                                   Ugrasena
+                                  </span>
+                                  <span class="person-note">
+                                   SON OF PARIKSHIT
+                                  </span>
+                                 </div>
+                                </li>
+                                <li>
+                                 <div class="person-card">
+                                  <span class="person-name">
+                                   Bhimasena
+                                  </span>
+                                  <span class="person-note">
+                                   SON OF PARIKSHIT
+                                  </span>
+                                 </div>
+                                </li>
+                               </ul>
+                              </li>
+                             </ul>
+                            </li>
+                           </ul>
+                          </li>
+                         </ul>
+                        </li>
+                       </ul>
+                      </li>
+                      <li>
+                       <div class="person-card">
+                        <button aria-expanded="true" aria-label="Toggle Ulupi's descendants" class="node-toggle" type="button">
+                         &minus;
+                        </button>
+                        <span class="person-name">
+                         Ulupi
+                        </span>
+                        <span class="person-note">
+                         NAGA PRINCESS &middot; WIFE OF ARJUNA
+                        </span>
+                       </div>
+                       <ul>
+                        <li>
+                         <div class="person-card">
+                          <span class="person-name">
+                           Iravan
+                          </span>
+                          <span class="person-note">
+                           SON OF ARJUNA AND ULUPI
+                          </span>
+                         </div>
+                        </li>
+                       </ul>
+                      </li>
+                      <li>
+                       <div class="person-card">
+                        <button aria-expanded="true" aria-label="Toggle Chitrangada's descendants" class="node-toggle" type="button">
+                         &minus;
+                        </button>
+                        <span class="person-name">
+                         Chitrangada
+                        </span>
+                        <span class="person-note">
+                         PRINCESS OF MANIPURA &middot; WIFE OF ARJUNA
+                        </span>
+                       </div>
+                       <ul>
+                        <li>
+                         <div class="person-card">
+                          <span class="person-name">
+                           Babruvahana
+                          </span>
+                          <span class="person-note">
+                           SON OF ARJUNA AND CHITRANGADA
+                          </span>
+                         </div>
+                        </li>
+                       </ul>
+                      </li>
+                     </ul>
+                    </li>
+                   </ul>
+                  </li>
+                  <li>
+                   <div class="person-card">
+                    <button aria-expanded="true" aria-label="Toggle Madri's descendants" class="node-toggle" type="button">
+                     &minus;
+                    </button>
+                    <span class="person-name">
+                     Madri
+                    </span>
+                    <span class="person-note">
+                     SECOND WIFE OF PANDU
+                    </span>
+                   </div>
+                   <ul>
+                    <li>
+                     <div class="person-card">
+                      <button aria-expanded="true" aria-label="Toggle Nakula's descendants" class="node-toggle" type="button">
+                       &minus;
+                      </button>
+                      <span class="person-name">
+                       Nakula
+                      </span>
+                      <span class="person-note">
+                       SON OF THE ASHWINI KUMARAS
+                      </span>
+                     </div>
+                     <ul>
+                      <li>
+                       <div class="person-card">
+                        <button aria-expanded="true" aria-label="Toggle Draupadi's descendants" class="node-toggle" type="button">
+                         &minus;
+                        </button>
+                        <span class="person-name">
+                         Draupadi
+                        </span>
+                        <span class="person-note">
+                         WIFE OF ALL FIVE PANDAVAS
+                        </span>
+                       </div>
+                       <ul>
+                        <li>
+                         <div class="person-card">
+                          <span class="person-name">
+                           Shatanika
+                          </span>
+                          <span class="person-note">
+                           SON OF NAKULA AND DRAUPADI
+                          </span>
+                         </div>
+                        </li>
+                       </ul>
+                      </li>
+                      <li>
+                       <div class="person-card">
+                        <button aria-expanded="true" aria-label="Toggle Karenumati's descendants" class="node-toggle" type="button">
+                         &minus;
+                        </button>
+                        <span class="person-name">
+                         Karenumati
+                        </span>
+                        <span class="person-note">
+                         WIFE OF NAKULA
+                        </span>
+                       </div>
+                       <ul>
+                        <li>
+                         <div class="person-card">
+                          <span class="person-name">
+                           Niramitra
+                          </span>
+                          <span class="person-note">
+                           SON OF NAKULA AND KARENUMATI
+                          </span>
+                         </div>
+                        </li>
+                       </ul>
+                      </li>
+                     </ul>
+                    </li>
+                    <li>
+                     <div class="person-card">
+                      <button aria-expanded="true" aria-label="Toggle Sahadeva's descendants" class="node-toggle" type="button">
+                       &minus;
+                      </button>
+                      <span class="person-name">
+                       Sahadeva
+                      </span>
+                      <span class="person-note">
+                       SON OF THE ASHWINI KUMARAS
+                      </span>
+                     </div>
+                     <ul>
+                      <li>
+                       <div class="person-card">
+                        <button aria-expanded="true" aria-label="Toggle Draupadi's descendants" class="node-toggle" type="button">
+                         &minus;
+                        </button>
+                        <span class="person-name">
+                         Draupadi
+                        </span>
+                        <span class="person-note">
+                         WIFE OF ALL FIVE PANDAVAS
+                        </span>
+                       </div>
+                       <ul>
+                        <li>
+                         <div class="person-card">
+                          <span class="person-name">
+                           Shrutasena
+                          </span>
+                          <span class="person-note">
+                           SON OF SAHADEVA AND DRAUPADI
+                          </span>
+                         </div>
+                        </li>
+                       </ul>
+                      </li>
+                      <li>
+                       <div class="person-card">
+                        <button aria-expanded="true" aria-label="Toggle Vijaya's descendants" class="node-toggle" type="button">
+                         &minus;
+                        </button>
+                        <span class="person-name">
+                         Vijaya
+                        </span>
+                        <span class="person-note">
+                         WIFE OF SAHADEVA
+                        </span>
+                       </div>
+                       <ul>
+                        <li>
+                         <div class="person-card">
+                          <span class="person-name">
+                           Suhotra
+                          </span>
+                          <span class="person-note">
+                           SON OF SAHADEVA AND VIJAYA
+                          </span>
+                         </div>
+                        </li>
+                       </ul>
+                      </li>
+                     </ul>
+                    </li>
+                   </ul>
+                  </li>
+                 </ul>
+                </li>
+               </ul>
+              </li>
+              <li>
+               <div class="person-card">
+                <button aria-expanded="true" aria-label="Toggle Palace Maid's descendants" class="node-toggle" type="button">
+                 &minus;
+                </button>
+                <span class="person-name">
+                 Palace Maid
+                </span>
+                <span class="person-note">
+                 MAID OF AMBIKA &middot; NIYOGA WITH VYASA
+                </span>
+               </div>
+               <ul>
+                <li>
+                 <div class="person-card">
+                  <span class="person-name">
+                   Vidura
+                  </span>
+                  <span class="person-note">
+                   SON OF VYASA AND THE PALACE MAID
+                  </span>
+                 </div>
+                </li>
+               </ul>
+              </li>
+             </ul>
+            </li>
+           </ul>
+          </li>
+         </ul>
+        </li>
+       </ul>
+      </div>
+     </div>
+     <p class="tree-hint">
+      On smaller screens, scroll horizontally to explore the full family tree.
+     </p>
+    </div>
+   </section>
+   <section class="about-section" id="about">
+    <div class="about-symbol">
+     ❖
+    </div>
+    <div>
+     <p class="eyebrow">
+      A NOTE ON THE LINEAGE
+     </p>
+     <h2>
+      One family. Many destinies.
+     </h2>
+     <p>
+      This is a simplified relationship map designed as a starting point for exploring the Mahabharata. The Pandavas' divine parentage, the niyoga births, and the different recensions of the epic involve details that can be expanded in individual character pages.
+     </p>
+    </div>
+   </section>
+   <section class="sources-section" id="sources">
+    <h2>
+     Sources &amp; further reading
+    </h2>
+    <p>
+    The personalities included in this flowchart are based on the general narrative and commonly known accounts of the Mahabharata. The family relationships and information presented are currently being compiled as part of the project's initial development and research phase. Detailed references and source-based verification will be incorporated as the project progresses.
+    </p>
+   </section>
+  </main>
+  <footer class="site-footer">
+   <div class="footer-brand">
+    MAHABHARATA
+   </div>
+   <p>
+    An exploration of the epic, its people, places, and traditions.
+   </p>
+   <span>
+    &copy;
+    <span id="year">
+    </span>
+    Mahabharata Project &middot; Built for learning and exploration
+   </span>
+  </footer>
+  <script src="script.js">
+  </script>
+ </body>
+</html>
